@@ -1,0 +1,15 @@
+id = "abyss"
+name = "Abyss & Seal"
+description = "Language support, syntax highlighting, and LSP integration for Abyss and Seal"
+version = "0.2.0"
+schema_version = 1
+authors = ["Abyss Contributors"]
+repository = "https://github.com/abysslang/abyss-editors"
+
+[grammars.abyss]
+repository = "https://github.com/abysslang/tree-sitter-abyss"
+rev = "72e05bf99bd641194d714de227f6ea188f3ac2eb"
+
+[language_servers.abyssls]
+name = "abyssls"
+languages = ["Abyss"]

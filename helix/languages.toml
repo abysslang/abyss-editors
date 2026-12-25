@@ -1,0 +1,26 @@
+[language-server.abyssls]
+command = "abyssls"
+args = ["--stdio"]
+
+[[language]]
+name = "abyss"
+scope = "source.abyss"
+injection-regex = "abyss"
+file-types = ["a"]
+comment-token = "--"
+indent = { tab-width = 4, unit = "    " }
+roots = ["pod.json", ".git"]
+language-servers = ["abyssls"]
+
+[[grammar]]
+name = "abyss"
+source = { git = "https://github.com/abysslang/tree-sitter-abyss", rev = "72e05bf99bd641194d714de227f6ea188f3ac2eb" }
+
+[[language]]
+name = "seal"
+scope = "source.seal"
+injection-regex = "seal"
+file-types = ["seal"]
+comment-token = "--"
+indent = { tab-width = 2, unit = "  " }
+roots = ["pod.json", ".git"]

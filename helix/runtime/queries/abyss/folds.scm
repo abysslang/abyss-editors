@@ -1,0 +1,12 @@
+(block) @fold
+(struct_expression) @fold
+(nominal_tuple) @fold
+(enum_expression) @fold
+(match_expression) @fold
+(extern_expression) @fold
+(parameter_list) @fold
+(argument_list) @fold
+(struct_initializer) @fold
+(tuple_initializer) @fold
+(array_initializer) @fold
+(typed_literal) @fold

@@ -1,0 +1,7 @@
+node_modules/
+*.vsix
+target/
+*.wasm
+installation.json
+.DS_Store
+__pycache__/

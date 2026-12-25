@@ -1,0 +1,81 @@
+{
+  "name": "abyss-lang",
+  "displayName": "Abyss & Seal",
+  "description": "Syntax highlighting, language configurations, and LSP support for Abyss and Seal",
+  "version": "0.2.0",
+  "publisher": "abyss",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abysslang/abyss-editors"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.82.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:abyss"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false
+    }
+  },
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "abyss",
+        "aliases": ["Abyss", "abyss"],
+        "extensions": [".a"],
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "seal",
+        "aliases": ["Seal", "seal"],
+        "extensions": [".seal"],
+        "configuration": "./seal-language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "abyss",
+        "scopeName": "source.abyss",
+        "path": "./syntaxes/abyss.tmLanguage.json"
+      },
+      {
+        "language": "seal",
+        "scopeName": "source.seal",
+        "path": "./syntaxes/seal.tmLanguage.json"
+      }
+    ],
+    "configuration": {
+      "title": "Abyss Language Server",
+      "properties": {
+        "abyssls.serverPath": {
+          "type": "string",
+          "default": "",
+          "scope": "machine",
+          "description": "Path to the abyssls executable. Leave empty to use the installed toolchain or PATH."
+        },
+        "abyssls.importPaths": {
+          "type": "array",
+          "items": { "type": "string" },
+          "default": [],
+          "description": "Compiler import search directories (-I), relative to the workspace."
+        },
+        "abyssls.moduleMappings": {
+          "type": "object",
+          "additionalProperties": { "type": "string" },
+          "default": {},
+          "description": "Compiler module path mappings (--map), relative to the workspace."
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "vscode-languageclient": "9.0.1"
+  }
+}
