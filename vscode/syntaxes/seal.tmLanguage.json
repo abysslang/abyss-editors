@@ -164,7 +164,7 @@
         },
         {
           "name": "keyword.control.contract.seal",
-          "match": "\\b(byte|pair|read|buffer|loop|length|requires|ensures|invariant|where|returns|dest|unchanged|when|store|old|fill|copy|move|contains|equal|cleared|variant|modifies|region|disjoint|let|inline|runtime|link|backing|load8|load16|load32|load64|store8|store16|store32|store64)\\b"
+          "match": "\\b(byte|pair|read|buffer|loop|length|requires|ensures|invariant|where|returns|dest|unchanged|when|store|old|layout|fill|map|fold|copy|move|contains|equal|cleared|variant|modifies|region|disjoint|let|inline|runtime|link|backing|load8|load16|load32|load64|store8|store16|store32|store64)\\b"
         }
       ]
     },
@@ -240,7 +240,7 @@
       "patterns": [
         {
           "name": "constant.numeric.integer.seal",
-          "match": "\\b[0-9]+\\b"
+          "match": "\\b(?:0[xX][0-9a-fA-F]+|[0-9]+)\\b"
         }
       ]
     },
@@ -268,7 +268,11 @@
         },
         {
           "name": "keyword.operator.comparison.seal",
-          "match": "="
+          "match": "=>|==|!=|<=|>=|[=<>]"
+        },
+        {
+          "name": "keyword.operator.arithmetic.seal",
+          "match": "[-+*/%&|^]"
         },
         {
           "name": "keyword.operator.type.seal",
@@ -280,11 +284,11 @@
       "patterns": [
         {
           "name": "punctuation.separator.seal",
-          "match": ","
+          "match": "[,.]"
         },
         {
           "name": "punctuation.bracket.seal",
-          "match": "[\\(\\)]"
+          "match": "[(){}]"
         }
       ]
     },
