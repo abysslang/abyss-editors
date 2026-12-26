@@ -21,6 +21,7 @@ name = "seal"
 scope = "source.seal"
 injection-regex = "seal"
 file-types = ["seal"]
+auto-pairs = { "(" = ")" }
 comment-token = "--"
 indent = { tab-width = 2, unit = "  " }
 roots = ["pod.json", ".git"]
