@@ -35,7 +35,6 @@
 (char) @string
 
 "@" @punctuation.special
-(splice_level) @punctuation.special
 
 (builtin_expression
   name: (identifier) @function.builtin)

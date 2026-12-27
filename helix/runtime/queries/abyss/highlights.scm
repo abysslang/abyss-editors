@@ -49,7 +49,6 @@
 (char) @constant.character
 
 "@" @special
-(splice_level) @special
 
 (builtin_expression
   name: (identifier) @function.builtin)

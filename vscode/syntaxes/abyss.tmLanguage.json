@@ -11,9 +11,6 @@
       "include": "#chars"
     },
     {
-      "include": "#macros"
-    },
-    {
       "include": "#builtins"
     },
     {
@@ -180,25 +177,6 @@
         {
           "name": "support.function.builtin.abyss",
           "match": "@[a-zA-Z_][a-zA-Z0-9_]*\\b"
-        }
-      ]
-    },
-    "macros": {
-      "patterns": [
-        {
-          "match": "(#)([a-zA-Z_][a-zA-Z0-9_]*)",
-          "captures": {
-            "1": {
-              "name": "keyword.control.macro.abyss"
-            },
-            "2": {
-              "name": "entity.name.function.macro.abyss"
-            }
-          }
-        },
-        {
-          "name": "keyword.control.macro.abyss",
-          "match": "#(?=[`\"\\(\\{])"
         }
       ]
     },
