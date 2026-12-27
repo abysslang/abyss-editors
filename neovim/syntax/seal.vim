@@ -4,7 +4,7 @@ endif
 
 syn match sealComment "--.*$"
 syn keyword sealKeyword theorem goal prove by import fn lam
-syn keyword sealContract byte pair read buffer loop length requires ensures invariant where returns dest unchanged when store old layout fill map fold copy move contains equal cleared variant modifies region disjoint alias readonly let inline runtime link backing load8 load16 load32 load64 store8 store16 store32 store64
+syn keyword sealContract byte pair read buffer loop length requires ensures invariant where returns dest unchanged when store old layout fill map fold copy move equal cleared variant modifies region disjoint alias readonly let inline runtime link backing load8 load16 load32 load64 store8 store16 store32 store64
 syn match sealContract "\<contains\>"
 syn keyword sealBuiltin refl sym trans comb abs beta normalize assume mp deduct inst_type inst typeof bdd
 syn keyword sealWordOp add sub mul div rem max implies null fresh base aligned fits carry borrow overflow sub_overflow eq lt le slt and or xor not select

@@ -24,4 +24,4 @@ file-types = ["seal"]
 auto-pairs = { "(" = ")", "{" = "}" }
 comment-token = "--"
 indent = { tab-width = 2, unit = "  " }
-roots = ["pod.json", ".git"]
+roots = ["pod.json", "seal/seal.lock", ".git"]
