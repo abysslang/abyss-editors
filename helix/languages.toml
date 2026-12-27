@@ -14,7 +14,7 @@ language-servers = ["abyssls"]
 
 [[grammar]]
 name = "abyss"
-source = { git = "https://github.com/abysslang/tree-sitter-abyss", rev = "72e05bf99bd641194d714de227f6ea188f3ac2eb" }
+source = { git = "https://github.com/abysslang/tree-sitter-abyss", rev = "7ec0433f0bad4bf1cbc462ba56e78945154e6ed2" }
 
 [[language]]
 name = "seal"

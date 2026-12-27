@@ -8,7 +8,7 @@ repository = "https://github.com/abysslang/abyss-editors"
 
 [grammars.abyss]
 repository = "https://github.com/abysslang/tree-sitter-abyss"
-rev = "72e05bf99bd641194d714de227f6ea188f3ac2eb"
+rev = "7ec0433f0bad4bf1cbc462ba56e78945154e6ed2"
 
 [language_servers.abyssls]
 name = "abyssls"

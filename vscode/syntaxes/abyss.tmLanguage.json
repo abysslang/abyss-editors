@@ -343,7 +343,7 @@
       "patterns": [
         {
           "name": "support.type.primitive.abyss",
-          "match": "\\b(u8|u16|u32|u64|u128|i8|i16|i32|i64|i128|f32|f64|bool|type|unit)\\b"
+          "match": "\\b(u8|u16|u32|u64|u128|i8|i16|i32|i64|i128|f32|f64|bool|type|unit|never)\\b"
         },
         {
           "name": "support.type.abyss",
@@ -472,10 +472,6 @@
         {
           "name": "punctuation.bracket.abyss",
           "match": "[\\(\\)\\[\\]\\{\\}]"
-        },
-        {
-          "name": "punctuation.hash.abyss",
-          "match": "#"
         }
       ]
     },
