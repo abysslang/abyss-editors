@@ -164,7 +164,7 @@
         },
         {
           "name": "keyword.control.contract.seal",
-          "match": "\\b(byte|pair|read|buffer|loop|length|requires|ensures|invariant|where|returns|dest|unchanged|when|store|old|layout|fill|map|fold|copy|move|contains|equal|cleared|variant|modifies|region|disjoint|let|inline|runtime|link|backing|load8|load16|load32|load64|store8|store16|store32|store64)\\b"
+          "match": "\\b(byte|pair|read|buffer|loop|length|requires|ensures|invariant|where|returns|dest|unchanged|when|store|old|layout|fill|map|fold|copy|move|contains|equal|cleared|variant|modifies|region|disjoint|alias|readonly|let|inline|runtime|link|backing|load8|load16|load32|load64|store8|store16|store32|store64)\\b"
         }
       ]
     },
