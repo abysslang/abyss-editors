@@ -11,9 +11,6 @@
       "include": "#chars"
     },
     {
-      "include": "#builtins"
-    },
-    {
       "include": "#function_definitions"
     },
     {
@@ -169,14 +166,6 @@
               "include": "#escape_sequences"
             }
           ]
-        }
-      ]
-    },
-    "builtins": {
-      "patterns": [
-        {
-          "name": "support.function.builtin.abyss",
-          "match": "@[a-zA-Z_][a-zA-Z0-9_]*\\b"
         }
       ]
     },

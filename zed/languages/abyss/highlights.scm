@@ -34,10 +34,6 @@
 (raw_string) @string
 (char) @string
 
-"@" @punctuation.special
-
-(builtin_expression
-  name: (identifier) @function.builtin)
 
 ((identifier) @type.builtin
  (#match? @type.builtin "^(Self|type|unit|bool|never|i8|i16|i32|i64|i128|u8|u16|u32|u64|u128|f32|f64)$"))
